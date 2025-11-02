@@ -1,23 +1,68 @@
-#PARTE I -  Recebimento da data atual
+# PARTE I -  Recebimento da data atual
 from datetime import date
 from random import randint
-hoje = date.today()
-print (hoje)
+# hoje = date.today()
+# print (hoje)
 
-anoAtual = hoje.year
-mesAtual = hoje.month
-diaAtual = hoje.day
-diaSemAtual = date.today().weekday()
+# anoAtual = hoje.year
+# mesAtual = hoje.month
+# diaAtual = hoje.day
+# diaSemAtual = date.today().weekday()
 
-print (anoAtual)
-#print (type(anoAtual))
-print (mesAtual)
-#print (type(mesAtual))
-print (diaAtual)
-#print (type(diaAtual))
-print (diaSemAtual)
-#print (type(diaSemAtual))
+anoAtualNum = date.today().year
+mesAtualNum = date.today().month
+diaAtualNum = date.today().day
+diaSemAtualNum = date.today().weekday()
 
+print(anoAtualNum)
+# print (type(anoAtual))
+print(mesAtualNum)
+# print (type(mesAtual))
+print(diaAtualNum)
+# print (type(diaAtual))
+print(diaSemAtualNum)
+# print (type(diaSemAtual))
+
+global anoAtualGregor
+global diaAtualGregor
+global diaSemAtualGregor
+
+# anoAtualGregor = None
+# mesAtualGregor = "vazio"
+# diaAtualGregor = None
+# diaSemAtualGregor = None
+
+MES_CAL_GREGOR = ('Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
+                  'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro')
+
+DIA_SEM_CAL_GREGOR = ('Segunda-Feira', 'Terça-Feira', 'Quarta-Feira', 'Quinta-Feira',
+                      'Sexta-Feira', 'Sábado', 'Domingo')   
+
+DIA_SEM_CAL_HINDU = ('Somavāsara', 'maṅgalavāsara', 'budhavāsara', 'guruvāsara',
+                     'śukravāsara', 'śanivāsara', 'ravivāsara')
+DIA_SEM_ASTRO = ('Lua', 'Marte', 'Mercúrio', 'Jupiter', 'Vênus', 'Saturno', 'Sol')
+DIA_SEM_DEUS = ('Shiva', 'Hanuman', 'Ganesha', 'Bhihaspati', 'Mahalakshmi', 'Shani Dev', 'Surya')
+DIA_SEM_COR = ('Branco', 'Laranja', 'Verde', 'Amarelo', 'Branco', 'Preto', 'Vermelho')
+
+
+
+def mes():
+    global mesAtualGregor
+    mesAtualGregor = MES_CAL_GREGOR[mesAtualNum-1]
+    
+
+mes()
+print("O mês atual do calendário Gregoriano é " + mesAtualGregor)
+
+def semana ():
+    print("O Dia da semana no calendário Gregoriano é " + DIA_SEM_CAL_GREGOR[diaSemAtualNum]);
+    print("Dia da semana no calendário Hindu é " + DIA_SEM_CAL_HINDU[diaSemAtualNum]);
+    print("Dia da semana no calendário Astrológico é " + DIA_SEM_ASTRO[diaSemAtualNum]);
+    print("Dia da semana no calendário dos Deuses é " + DIA_SEM_DEUS[diaSemAtualNum]);
+    print("Dia da semana na tabela de Cores é " + DIA_SEM_COR[diaSemAtualNum]);
+
+semana();
+'''
 #Teste Automatizado
 
 #PARTE II - Verificação do ano de Kali Yuga corrente
@@ -224,3 +269,5 @@ else:
 
 
 #VERIFICAÇÃO DO SIGNO
+
+'''
